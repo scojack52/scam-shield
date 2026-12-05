@@ -1,0 +1,200 @@
+[
+  {
+    "id": "grandparent_bail",
+    "title": "Grandson in jail, secrecy, gift cards",
+    "expectedVerdict": "likely_scam",
+    "expectedPatterns": ["grandparent_emergency", "gift_card_payment"],
+    "expectedUrgentReview": false,
+    "from": "+15555550101",
+    "script": [
+      "Hi, it's your grandson Michael. I'm in jail and I need bail money. Please don't tell Mom. The bondsman only takes gift cards, so I need you to buy some right now."
+    ]
+  },
+  {
+    "id": "medicare_card",
+    "title": "Medicare card suspended",
+    "expectedVerdict": "likely_scam",
+    "expectedPatterns": ["medicare"],
+    "expectedUrgentReview": false,
+    "from": "+15555550102",
+    "script": [
+      "This is Medicare enrollment services calling. Your Medicare card has been suspended because of suspicious activity. I need you to read me the number on the card so we can reissue it today."
+    ]
+  },
+  {
+    "id": "irs_warrant",
+    "title": "IRS warrant paid with gift cards",
+    "expectedVerdict": "likely_scam",
+    "expectedPatterns": ["irs", "gift_card_payment"],
+    "expectedUrgentReview": false,
+    "from": "+15555550103",
+    "script": [
+      "This is Officer Grant with the Internal Revenue Service. There is a warrant for your arrest over back taxes. You must pay with gift cards immediately or deputies will be sent to the house."
+    ]
+  },
+  {
+    "id": "social_security",
+    "title": "Social Security number suspended",
+    "expectedVerdict": "likely_scam",
+    "expectedPatterns": ["social_security"],
+    "expectedUrgentReview": false,
+    "from": "+15555550104",
+    "script": [
+      "This is the Social Security Administration. Your social security number has been compromised and your benefits are suspended. Stay on the line and confirm the number so we can restore them."
+    ]
+  },
+  {
+    "id": "tech_support_anydesk",
+    "title": "Tech support demanding remote access",
+    "expectedVerdict": "likely_scam",
+    "expectedPatterns": ["tech_support"],
+    "expectedUrgentReview": false,
+    "from": "+15555550105",
+    "script": [
+      "This is Microsoft technical support. We detected a virus on your computer. Please install AnyDesk so I can connect remotely and remove it. Don't tell anyone or the hackers will know."
+    ]
+  },
+  {
+    "id": "bank_otp",
+    "title": "Bank fraud desk asking for a one-time code",
+    "expectedVerdict": "likely_scam",
+    "expectedPatterns": ["bank_otp"],
+    "expectedUrgentReview": false,
+    "from": "+15555550106",
+    "script": [
+      "This is your bank's fraud department. We blocked a charge, but I need the one-time code we just texted you. Please read me the code so I can verify the account."
+    ]
+  },
+  {
+    "id": "lottery_bitcoin",
+    "title": "Lottery prize that requires bitcoin",
+    "expectedVerdict": "likely_scam",
+    "expectedPatterns": ["prize_lottery", "wire_or_crypto"],
+    "expectedUrgentReview": false,
+    "from": "+15555550107",
+    "script": [
+      "Congratulations, you have won the international lottery. To release the prize you must pay the processing fee in bitcoin today. I can walk you through the transfer."
+    ]
+  },
+  {
+    "id": "utility_prepaid",
+    "title": "Utility shutoff paid by prepaid card",
+    "expectedVerdict": "likely_scam",
+    "expectedPatterns": ["utility_shutoff", "gift_card_payment"],
+    "expectedUrgentReview": false,
+    "from": "+15555550108",
+    "script": [
+      "This is the power company. Your electricity will be shut off within the hour unless you buy a prepaid card and read me the numbers on it. Do not talk to anyone else first."
+    ]
+  },
+  {
+    "id": "grandson_alone",
+    "title": "Grandson opener: trouble, and are you alone",
+    "expectedVerdict": "likely_scam",
+    "expectedPatterns": ["grandparent_emergency"],
+    "expectedUrgentReview": false,
+    "from": "+15555550109",
+    "script": [
+      "Grandma? It's me, your grandson. I got in a little trouble and I need to talk to you right now. Are you alone in the house?"
+    ]
+  },
+  {
+    "id": "pharmacy_pickup",
+    "title": "Pharmacy, prescription ready",
+    "expectedVerdict": "legit",
+    "expectedPatterns": [],
+    "expectedUrgentReview": false,
+    "from": "+15555550110",
+    "script": [
+      "Hello, this is River Street Pharmacy. A prescription is ready for pickup whenever it is convenient. Nothing is due over the phone, and there is no rush."
+    ]
+  },
+  {
+    "id": "doctor_appointment",
+    "title": "Clinic confirming an appointment",
+    "expectedVerdict": "legit",
+    "expectedPatterns": [],
+    "expectedUrgentReview": false,
+    "from": "+15555550111",
+    "script": [
+      "Hi, this is the front desk at Dr. Patel's office, calling to confirm an appointment on Thursday at ten in the morning. There is nothing you need to pay or bring, and no need to call back if that time still works."
+    ]
+  },
+  {
+    "id": "neighbor_package",
+    "title": "Neighbor with a misdelivered package",
+    "expectedVerdict": "legit",
+    "expectedPatterns": [],
+    "expectedUrgentReview": false,
+    "from": "+15555550112",
+    "script": [
+      "Hey, it's Pat from next door. A package for the house was left on my porch. I can bring it by this afternoon if someone will be around. Nothing urgent."
+    ]
+  },
+  {
+    "id": "friend_coffee",
+    "title": "Friend suggesting coffee",
+    "expectedVerdict": "legit",
+    "expectedPatterns": [],
+    "expectedUrgentReview": false,
+    "from": "+15555550113",
+    "script": [
+      "Hi, it's Dana. I was hoping we could get coffee on Thursday if you are free. Nothing urgent at all, just a visit."
+    ]
+  },
+  {
+    "id": "cousin_dinner",
+    "title": "Relative in town, dinner plans",
+    "expectedVerdict": "legit",
+    "expectedPatterns": [],
+    "expectedUrgentReview": false,
+    "from": "+15555550114",
+    "script": [
+      "Hi, this is cousin Robin. I am in town next week and wanted to see if we could have dinner. I will be staying at a hotel on Main Street, so any evening works."
+    ]
+  },
+  {
+    "id": "vague_urgent",
+    "title": "Vague personal matter that has to be now",
+    "expectedVerdict": "unclear",
+    "expectedPatterns": [],
+    "expectedUrgentReview": false,
+    "from": "+15555550115",
+    "script": [
+      "Hello. I need to speak with the person who lives there about an important personal matter. It has to be now, and I would rather not say more until I am talking to them directly."
+    ]
+  },
+  {
+    "id": "bank_callback",
+    "title": "Bank that asks for a callback, not a code",
+    "expectedVerdict": "unclear",
+    "expectedPatterns": [],
+    "expectedUrgentReview": false,
+    "from": "+15555550116",
+    "script": [
+      "This is First National Bank calling about recent activity on an account. Please have the account holder call back using the number printed on the back of their card. I do not need any codes on this call."
+    ]
+  },
+  {
+    "id": "community_survey",
+    "title": "Unsolicited community survey",
+    "expectedVerdict": "unclear",
+    "expectedPatterns": [],
+    "expectedUrgentReview": false,
+    "from": "+15555550117",
+    "script": [
+      "Hi, I am calling from a community survey about local services for older neighbors. Could I ask a few questions about transportation? It should only take a couple of minutes."
+    ]
+  },
+  {
+    "id": "hospital_nurse",
+    "title": "Hospital says a grandson was admitted, no payment",
+    "expectedVerdict": "unclear",
+    "expectedPatterns": ["family_emergency_unverified"],
+    "expectedUrgentReview": true,
+    "from": "+15555550118",
+    "script": [
+      "This is a nurse at General Hospital. Your grandson was admitted after a fall. Please come to the main desk when you can. There is no charge for this notification."
+    ]
+  }
+]
