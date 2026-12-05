@@ -1,0 +1,31 @@
+{
+  "name": "scam-shield",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI phone-call screener that protects older adults from phone scams. Dialogue and classification run on Grok.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "NODE_OPTIONS='--experimental-sqlite --disable-warning=ExperimentalWarning' node --watch --import tsx src/index.ts",
+    "start": "NODE_OPTIONS='--experimental-sqlite --disable-warning=ExperimentalWarning' node dist/index.js",
+    "demo": "NODE_OPTIONS='--experimental-sqlite --disable-warning=ExperimentalWarning' node --import tsx src/demo.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "NODE_OPTIONS='--experimental-sqlite --disable-warning=ExperimentalWarning' node --import tsx node_modules/vitest/vitest.mjs run"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "nodemailer": "^6.10.1",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.1",
+    "@types/nodemailer": "^6.4.17",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
